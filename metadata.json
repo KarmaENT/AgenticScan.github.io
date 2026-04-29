@@ -1,0 +1,6 @@
+{
+  "name": "AgenticAudit Forensic Scanner",
+  "description": "Forensic reliability platform for autonomous AI agents. analyzes trace logs for cyclical redundancies and high-entropy tokens.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["Forensic Analysis", "Lead Harvesting", "Dynamic Heatmapping"]
+}
